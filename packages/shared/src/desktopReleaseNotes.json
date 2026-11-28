@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "version": "2.0.12",
+  "publishedAt": "2026-09-16T00:00:00.000Z",
+  "releaseHighlights": {
+    "en": [
+      "Reduced repeated layout work when resizing windows and opening charts.",
+      "Hidden charts now wait for visibility changes without continuous rendering.",
+      "Bounded retained market data caches and updated dependencies for stability."
+    ],
+    "zh-CN": [
+      "减少窗口缩放和图表显示时的重复布局计算。",
+      "隐藏图表停止持续重绘，恢复显示时自动初始化。",
+      "限制行情缓存总量并更新依赖，改善内存占用和稳定性。"
+    ],
+    "ja": [
+      "ウィンドウの拡大縮小とチャート表示時の重複レイアウト処理を削減しました。",
+      "非表示チャートの連続描画を停止し、表示時に初期化します。",
+      "相場データのキャッシュ総量を制限し、依存関係を更新しました。"
+    ],
+    "ko": [
+      "창 크기 변경과 차트 표시 시 중복 레이아웃 계산을 줄였습니다.",
+      "숨겨진 차트의 연속 렌더링을 중지하고 표시될 때 초기화합니다.",
+      "시세 데이터 캐시 총량을 제한하고 의존성을 업데이트했습니다."
+    ],
+    "es": [
+      "Reducimos el cálculo repetido del diseño al redimensionar ventanas y mostrar gráficos.",
+      "Los gráficos ocultos esperan a ser visibles sin renderizar continuamente.",
+      "Limitamos la caché de datos de mercado y actualizamos las dependencias para mejorar la estabilidad."
+    ]
+  }
+}
